@@ -28,6 +28,18 @@
       "new_iterations": 35,
       "final_step": 150,
       "baseline_commit": "a865ba3965f6da15462f159f6f7404124c3e0f13"
+    },
+    "webshop_v33": {
+      "run_id": "gradus-webshop-h800-s0-v33-20261113",
+      "runtime_contract": "experiments/webshop_v33/frozen_run/config.json",
+      "seed_runs": {
+        "1": "gradus-webshop-h800-s1-v33-20261114",
+        "2": "gradus-webshop-h800-s2-v33-20261114"
+      },
+      "seed_contracts": {
+        "1": "experiments/webshop_v33/frozen_run/seeds/s1_config.json",
+        "2": "experiments/webshop_v33/frozen_run/seeds/s2_config.json"
+      }
     }
   },
   "files": {
@@ -40,8 +52,8 @@
       "bytes": 109
     },
     "README.md": {
-      "sha256": "045e86611692bad9407213114b6f2e44a99ee97a569f70ce12ad01c0d40aeb28",
-      "bytes": 4991
+      "sha256": "8a474893ceda3e2f33c6173076982aece29d1540e4f5cbfc195d1674687cbeaa",
+      "bytes": 5972
     },
     "experiments/alfworld_r2/README.md": {
       "sha256": "28470b1bebcfba4cc59731164485fea7d72adfb63edc1cc1e09a76e336da75b2",
@@ -475,6 +487,106 @@
       "sha256": "dfe1624546e666cfe0437444ec77fdeaa9572cc9f8bcd1dfd83e50c0c73db081",
       "bytes": 18722
     },
+    "experiments/webshop_v33/README.md": {
+      "sha256": "a4c73b0b7b4f740102ff7307abc8c2a471966a89879193368c3915f8d418f728",
+      "bytes": 5773
+    },
+    "experiments/webshop_v33/frozen_run/config.json": {
+      "sha256": "00920a89c88ed2dd38c798b25935a3678609799800c5d3e14ed9d3e22c6874e2",
+      "bytes": 14400
+    },
+    "experiments/webshop_v33/frozen_run/environment.sh": {
+      "sha256": "1ada09644dbb7e24caa25d64ae048259927b095796b95f699d757388e102a348",
+      "bytes": 1145
+    },
+    "experiments/webshop_v33/frozen_run/launch.sh": {
+      "sha256": "ae90cf3dbc9ac160ac942ae5801e3a1c76b84ed16c955fa65edc99d837c25d37",
+      "bytes": 2460
+    },
+    "experiments/webshop_v33/frozen_run/monitor.py": {
+      "sha256": "90e448a9d10839aaf60146f5ee3f0f146145f72c09da653d6facc3ab1829a602",
+      "bytes": 2313
+    },
+    "experiments/webshop_v33/frozen_run/seeds/s1_config.json": {
+      "sha256": "c65ec1ab87f1c87798bf2aaeb3ebc60fd83a648e24c12ab50a28841c13d6621d",
+      "bytes": 14403
+    },
+    "experiments/webshop_v33/frozen_run/seeds/s2_config.json": {
+      "sha256": "b956b77203138f286aa5b42abd355fe93e49a97492f429cf190151e813ba7751",
+      "bytes": 14403
+    },
+    "experiments/webshop_v33/results/panel_512x3_comparison.json": {
+      "sha256": "e77acf09455c52e8e9fd2eb61980c62908aee9236a7200c95d2bcb4ae41ef092",
+      "bytes": 17469
+    },
+    "experiments/webshop_v33/test_intervention.py": {
+      "sha256": "ed4393f5d2687bae6ba54f807dc5fc6c95334966b32580a2b78adfdd9ed5e72b",
+      "bytes": 5070
+    },
+    "experiments/webshop_v33/test_v3.py": {
+      "sha256": "b8ea4a193d217f600a56ac8a69cddf1ee9ce4709d933e7d975d30a608323b90b",
+      "bytes": 9924
+    },
+    "experiments/webshop_v33/test_v31.py": {
+      "sha256": "05500637f1aa44e93ea4b5e934aa969d57257ca522f93d361de978063a261212",
+      "bytes": 14383
+    },
+    "experiments/webshop_v33/test_v32.py": {
+      "sha256": "c36a8b3a09bec76688d25b392033c9253bca0fff2b993f18df8b6fe11fe502a9",
+      "bytes": 9951
+    },
+    "experiments/webshop_v33/test_v33.py": {
+      "sha256": "a5587922848333fb9ad6ed2e311a3ee449f91b9949664b54000764a6841d4622",
+      "bytes": 18869
+    },
+    "experiments/webshop_v33/v33_config.json": {
+      "sha256": "f6e1fd136c72fc8f5dd3b6a76a1a0a233181ff85aa5fc3417c42cb2794288388",
+      "bytes": 815
+    },
+    "experiments/webshop_v33/webshop/__init__.py": {
+      "sha256": "b7c48438e7d2d85dd8fb4c0622c919944c76ebee3a166f188def5213ea48690d",
+      "bytes": 78
+    },
+    "experiments/webshop_v33/webshop/actor_audit.py": {
+      "sha256": "a0b43f8a4dfd6a20370b02f5b25e4c47a02192711c48625c4186ac9f5986d5a4",
+      "bytes": 4387
+    },
+    "experiments/webshop_v33/webshop/adapter.py": {
+      "sha256": "c08a2ea8991c6f35b71697153ef93f15d9a26b9ed1d868e4e6f98950aaf916b7",
+      "bytes": 14399
+    },
+    "experiments/webshop_v33/webshop/core.py": {
+      "sha256": "9c4d9d525a5cdee518d71ed4fcf40d017d02e45395fbd9f2c883cb6caac2eca9",
+      "bytes": 13909
+    },
+    "experiments/webshop_v33/webshop/entry.py": {
+      "sha256": "51f7266eb75a4bb61a6d1afd348fa6b2d7116853e3874c876ea0877d31f8578f",
+      "bytes": 4431
+    },
+    "experiments/webshop_v33/webshop/integration.py": {
+      "sha256": "f2102fd3d97ab44d34c5390fd62512fef6f283476cb787bd3487f51eb87537c9",
+      "bytes": 14571
+    },
+    "experiments/webshop_v33/webshop/native_retention.py": {
+      "sha256": "fc636f6318c8c0b447c59e3949ed61d97ca078389016f5e11b0da8ecb3d6ff2e",
+      "bytes": 26227
+    },
+    "experiments/webshop_v33/webshop/persistence.py": {
+      "sha256": "03b703e10b906aa90d5a9f3f8cb2cbc9dbf8d9c5493407a42fdbfb6c7866c261",
+      "bytes": 9876
+    },
+    "experiments/webshop_v33/webshop/r2_credit.py": {
+      "sha256": "dc0485e09c91679ad95eeb53761aff96d4a217356686a66ac435c789b49f9846",
+      "bytes": 28001
+    },
+    "experiments/webshop_v33/webshop/test_r2_aligned.py": {
+      "sha256": "bd6bcb641c6241500b157e35c91893586ebb4c4c4a9823680958e5c22ad096b4",
+      "bytes": 9661
+    },
+    "experiments/webshop_v33/webshop/test_webshop.py": {
+      "sha256": "dfe1624546e666cfe0437444ec77fdeaa9572cc9f8bcd1dfd83e50c0c73db081",
+      "bytes": 18722
+    },
     "reports/gradus/EXPERIMENT_STATUS.md": {
       "sha256": "1708635351e833281c4403fbec4cc1f05161662acced44535b5656a0f8e1a4d2",
       "bytes": 20010
@@ -612,9 +724,9 @@
       "bytes": 3570
     },
     "scripts/verify_snapshots.py": {
-      "sha256": "1de167b96dd00bdb3da585c60074e4cbd3296b57c4031dc1dbd98b515b7d4605",
-      "bytes": 2273
+      "sha256": "65ba5698f60a734cd24da0d674bec354c652413fba34316b9e29aeb2488c496d",
+      "bytes": 2287
     }
   },
-  "documentation_updated_date": "2026-11-11"
+  "documentation_updated_date": "2026-11-24"
 }

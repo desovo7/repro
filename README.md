@@ -6,6 +6,10 @@ each trained **150 iterations**; the new polarity intervention resumes aligned
 iteration **115** for **35 additional iterations**, ending at **150**.
 Each experiment has its own import root.
 
+**Added 2026-11-24: [WebShop v3.3](experiments/webshop_v33/README.md)**, the best WebShop version so far, trained
+from scratch for 150 iterations with training seeds **0, 1 and 2**. Together with ALFWorld R2 it is the frozen
+method: ALFWorld uses R2, WebShop uses v3.3.
+
 **[当前实验情况与问题（中文，2026-11-11）](reports/gradus/EXPERIMENT_STATUS.md)**
 summarizes ALFWorld and all WebShop results, evaluation protocols, known
 problems, completed checks, checkpoint status, and proposed next validations.
@@ -16,6 +20,7 @@ problems, completed checks, checkpoint status, and proposed next validations.
 | [WebShop R2](experiments/webshop_r2/README.md) | `gradus-webshop-h800-s0-r2-jvmcap-20261108` | `webshop/core.py` |
 | [WebShop R2 aligned](experiments/webshop_r2_aligned/README.md) | `gradus-webshop-h800-s0-r2aligned-20261109` | `webshop/adapter.py`, `r2_credit.py`, `core.py` |
 | [WebShop R2 polarity intervention](experiments/webshop_r2_polarity/README.md) | `gradus-webshop-h800-s0-polarity-from115-20261111` | Three independent credit gates, jointly enabled for the 35-round continuation |
+| [WebShop v3.3](experiments/webshop_v33/README.md) | `gradus-webshop-h800-s{0,1,2}-v33-*` | R2-aligned core plus the general and ending rule layers in `v33_config.json` |
 
 ALFWorld code comes from the frozen `gradus-20261106a` release. All WebShop
 implementations come from their actual run directories and match the SHA-256
@@ -64,12 +69,20 @@ generation repeats. Iteration 150 results are:
 
 | Model | Success rate | Task score |
 | --- | ---: | ---: |
-| Local GiGPO | 70.64% | 0.8399 |
+| Local GiGPO, seed 0 | 70.64% | 0.8399 |
 | WebShop R2 | 65.43% | 0.7576 |
 | WebShop R2 aligned | 65.04% | 0.7922 |
-| WebShop R2 polarity, aligned115→150 | **73.37%** | **0.8555** |
+| WebShop R2 polarity, aligned115→150 | 73.37% | 0.8555 |
+| WebShop v3.3, seed 0 | **74.67%** | **0.8715** |
+| WebShop v3.3, seeds 1 / 2 | 69.14% / 71.42% | 0.8238 / 0.8705 |
+| WebShop v3.3, mean of seeds 0–2 | 71.74% ± 2.78 | 0.8553 |
 
-The original aligned version did not outperform local GiGPO. The new combined
+v3.3 seed 0 minus local GiGPO seed 0 is **+4.04 points** of success (paired task-cluster 95% interval
+**[+1.43, +6.71]**); the 3-seed mean minus GiGPO seed 0 is +1.11 [−1.02, +3.30]. Local GiGPO has been evaluated on
+this panel for seed 0 only, so the seed-paired 3-seed comparison is still missing. See the
+[v3.3 README](experiments/webshop_v33/README.md).
+
+The original aligned version did not outperform local GiGPO. The polarity
 intervention achieved **1127/1536** successes, **+2.73 percentage points** over
 GiGPO (paired task-cluster 95% interval **[+0.26, +5.27]**). It did not meet every
 behavior target: **67 format-invalid actions (0.75%)** and **one option-loop

@@ -1,0 +1,656 @@
+{
+  "at": "2026-11-14T23:04:32.588145+00:00",
+  "protocol_sha256": "6699445f6b9612b55f863f1e138c7b1fd1d5d3020613ff55806746dbde4792b8",
+  "checkpoints": {
+    "v33s1_150": {
+      "status": "verified",
+      "tag": "v33s1_150",
+      "at": "2026-11-14T22:47:40.094057+00:00",
+      "episodes": 1536,
+      "unique_tasks": 512,
+      "means": {
+        "success": 0.69140625,
+        "score": 0.8237789586715368,
+        "timeout": 0.031901041666666664,
+        "steps": 5.74609375,
+        "failed_buy": 0.2766927083333333,
+        "option_loop": 0.0006510416666666666
+      },
+      "counts": {
+        "success": 1062.0,
+        "timeout": 49.0,
+        "failed_buy": 425.0,
+        "option_loop": 1.0,
+        "repeated_option_actions": 26,
+        "format_invalid_actions": 21,
+        "unexecutable_actions": 197,
+        "steps": 8826
+      },
+      "by_seed": {
+        "0": {
+          "success": 0.689453125,
+          "score": 0.814892578125,
+          "timeout": 0.03515625,
+          "steps": 5.77734375,
+          "failed_buy": 0.275390625,
+          "option_loop": 0.001953125
+        },
+        "1": {
+          "success": 0.693359375,
+          "score": 0.8335321687860751,
+          "timeout": 0.025390625,
+          "steps": 5.6796875,
+          "failed_buy": 0.28125,
+          "option_loop": 0.0
+        },
+        "2": {
+          "success": 0.69140625,
+          "score": 0.8229121291035354,
+          "timeout": 0.03515625,
+          "steps": 5.78125,
+          "failed_buy": 0.2734375,
+          "option_loop": 0.0
+        }
+      },
+      "task_manifest_sha256": "7dcf719173437f29b7355d443870ad01f3188a88780dae52dfc3ceb2c10f7f83",
+      "elapsed_seconds": 889.9957370359916
+    },
+    "v33s2_150": {
+      "status": "verified",
+      "tag": "v33s2_150",
+      "at": "2026-11-14T23:04:30.816489+00:00",
+      "episodes": 1536,
+      "unique_tasks": 512,
+      "means": {
+        "success": 0.7141927083333334,
+        "score": 0.8705246381222944,
+        "timeout": 0.01171875,
+        "steps": 6.060546875,
+        "failed_buy": 0.2740885416666667,
+        "option_loop": 0.0006510416666666666
+      },
+      "counts": {
+        "success": 1097.0,
+        "timeout": 18.0,
+        "failed_buy": 421.0,
+        "option_loop": 1.0,
+        "repeated_option_actions": 68,
+        "format_invalid_actions": 54,
+        "unexecutable_actions": 448,
+        "steps": 9309
+      },
+      "by_seed": {
+        "0": {
+          "success": 0.705078125,
+          "score": 0.8662175606511544,
+          "timeout": 0.017578125,
+          "steps": 6.134765625,
+          "failed_buy": 0.27734375,
+          "option_loop": 0.0
+        },
+        "1": {
+          "success": 0.720703125,
+          "score": 0.8725965852723665,
+          "timeout": 0.005859375,
+          "steps": 5.95703125,
+          "failed_buy": 0.2734375,
+          "option_loop": 0.001953125
+        },
+        "2": {
+          "success": 0.716796875,
+          "score": 0.8727597684433622,
+          "timeout": 0.01171875,
+          "steps": 6.08984375,
+          "failed_buy": 0.271484375,
+          "option_loop": 0.0
+        }
+      },
+      "task_manifest_sha256": "7dcf719173437f29b7355d443870ad01f3188a88780dae52dfc3ceb2c10f7f83",
+      "elapsed_seconds": 888.6988152631093
+    },
+    "v33_150": {
+      "status": "verified",
+      "tag": "v33_150",
+      "at": "2026-11-14T22:22:19.835807+00:00",
+      "episodes": 1536,
+      "unique_tasks": 512,
+      "means": {
+        "success": 0.7467447916666666,
+        "score": 0.8715055808268699,
+        "timeout": 0.008463541666666666,
+        "steps": 5.354166666666667,
+        "failed_buy": 0.24479166666666666,
+        "option_loop": 0.0
+      },
+      "counts": {
+        "success": 1147.0,
+        "timeout": 13.0,
+        "failed_buy": 376.0,
+        "option_loop": 0.0,
+        "repeated_option_actions": 6,
+        "format_invalid_actions": 11,
+        "unexecutable_actions": 219,
+        "steps": 8224
+      },
+      "by_seed": {
+        "0": {
+          "success": 0.74609375,
+          "score": 0.873281454331259,
+          "timeout": 0.013671875,
+          "steps": 5.34765625,
+          "failed_buy": 0.240234375,
+          "option_loop": 0.0
+        },
+        "1": {
+          "success": 0.75,
+          "score": 0.8698759568339647,
+          "timeout": 0.005859375,
+          "steps": 5.3515625,
+          "failed_buy": 0.244140625,
+          "option_loop": 0.0
+        },
+        "2": {
+          "success": 0.744140625,
+          "score": 0.871359331315386,
+          "timeout": 0.005859375,
+          "steps": 5.36328125,
+          "failed_buy": 0.25,
+          "option_loop": 0.0
+        }
+      },
+      "task_manifest_sha256": "7dcf719173437f29b7355d443870ad01f3188a88780dae52dfc3ceb2c10f7f83",
+      "elapsed_seconds": 1022.7767650750466
+    },
+    "gigpo_150": {
+      "status": "verified",
+      "tag": "gigpo_150",
+      "at": "2026-11-14T22:22:21.053379+00:00",
+      "episodes": 1536,
+      "unique_tasks": 512,
+      "means": {
+        "success": 0.7063802083333334,
+        "score": 0.8398549694301647,
+        "timeout": 0.037109375,
+        "steps": 5.482421875,
+        "failed_buy": 0.2565104166666667,
+        "option_loop": 0.0
+      },
+      "counts": {
+        "success": 1085.0,
+        "timeout": 57.0,
+        "failed_buy": 394.0,
+        "option_loop": 0.0,
+        "repeated_option_actions": 66,
+        "format_invalid_actions": 3,
+        "unexecutable_actions": 96,
+        "steps": 8421
+      },
+      "by_seed": {
+        "0": {
+          "success": 0.7109375,
+          "score": 0.8403789076591811,
+          "timeout": 0.037109375,
+          "steps": 5.484375,
+          "failed_buy": 0.251953125,
+          "option_loop": 0.0
+        },
+        "1": {
+          "success": 0.708984375,
+          "score": 0.8411113999932359,
+          "timeout": 0.041015625,
+          "steps": 5.509765625,
+          "failed_buy": 0.25,
+          "option_loop": 0.0
+        },
+        "2": {
+          "success": 0.69921875,
+          "score": 0.8380746006380771,
+          "timeout": 0.033203125,
+          "steps": 5.453125,
+          "failed_buy": 0.267578125,
+          "option_loop": 0.0
+        }
+      },
+      "task_manifest_sha256": "7dcf719173437f29b7355d443870ad01f3188a88780dae52dfc3ceb2c10f7f83",
+      "elapsed_seconds": 909.0266521460144
+    },
+    "aligned_150": {
+      "status": "verified",
+      "tag": "aligned_150",
+      "at": "2026-11-14T22:22:22.590809+00:00",
+      "episodes": 1536,
+      "unique_tasks": 512,
+      "means": {
+        "success": 0.650390625,
+        "score": 0.7921986748060966,
+        "timeout": 0.028645833333333332,
+        "steps": 5.421223958333333,
+        "failed_buy": 0.3209635416666667,
+        "option_loop": 0.0
+      },
+      "counts": {
+        "success": 999.0,
+        "timeout": 44.0,
+        "failed_buy": 493.0,
+        "option_loop": 0.0,
+        "repeated_option_actions": 14,
+        "format_invalid_actions": 1573,
+        "unexecutable_actions": 187,
+        "steps": 8327
+      },
+      "by_seed": {
+        "0": {
+          "success": 0.642578125,
+          "score": 0.7852779398336039,
+          "timeout": 0.02734375,
+          "steps": 5.4375,
+          "failed_buy": 0.330078125,
+          "option_loop": 0.0
+        },
+        "1": {
+          "success": 0.658203125,
+          "score": 0.8008572823660715,
+          "timeout": 0.02734375,
+          "steps": 5.404296875,
+          "failed_buy": 0.314453125,
+          "option_loop": 0.0
+        },
+        "2": {
+          "success": 0.650390625,
+          "score": 0.7904608022186147,
+          "timeout": 0.03125,
+          "steps": 5.421875,
+          "failed_buy": 0.318359375,
+          "option_loop": 0.0
+        }
+      },
+      "task_manifest_sha256": "7dcf719173437f29b7355d443870ad01f3188a88780dae52dfc3ceb2c10f7f83",
+      "elapsed_seconds": 975.7409419829492
+    },
+    "polarity_150": {
+      "status": "verified",
+      "tag": "polarity_150",
+      "at": "2026-11-14T22:22:23.926602+00:00",
+      "episodes": 1536,
+      "unique_tasks": 512,
+      "means": {
+        "success": 0.7337239583333334,
+        "score": 0.8554951674482925,
+        "timeout": 0.018880208333333332,
+        "steps": 5.782552083333333,
+        "failed_buy": 0.24739583333333334,
+        "option_loop": 0.0006510416666666666
+      },
+      "counts": {
+        "success": 1127.0,
+        "timeout": 29.0,
+        "failed_buy": 380.0,
+        "option_loop": 1.0,
+        "repeated_option_actions": 29,
+        "format_invalid_actions": 67,
+        "unexecutable_actions": 269,
+        "steps": 8882
+      },
+      "by_seed": {
+        "0": {
+          "success": 0.734375,
+          "score": 0.855349258488907,
+          "timeout": 0.01953125,
+          "steps": 5.806640625,
+          "failed_buy": 0.24609375,
+          "option_loop": 0.001953125
+        },
+        "1": {
+          "success": 0.728515625,
+          "score": 0.8579101632959055,
+          "timeout": 0.017578125,
+          "steps": 5.7578125,
+          "failed_buy": 0.25390625,
+          "option_loop": 0.0
+        },
+        "2": {
+          "success": 0.73828125,
+          "score": 0.8532260805600649,
+          "timeout": 0.01953125,
+          "steps": 5.783203125,
+          "failed_buy": 0.2421875,
+          "option_loop": 0.0
+        }
+      },
+      "task_manifest_sha256": "7dcf719173437f29b7355d443870ad01f3188a88780dae52dfc3ceb2c10f7f83",
+      "elapsed_seconds": 1037.6185830440372
+    }
+  },
+  "paired_contrasts": [
+    {
+      "candidate": "v33s1_150",
+      "reference": "v33_150",
+      "metrics": {
+        "success": {
+          "difference": -0.05533854166666668,
+          "ci95": [
+            -0.08203125,
+            -0.028645833333333336
+          ]
+        },
+        "score": {
+          "difference": -0.04772662215533309,
+          "ci95": [
+            -0.0686124239981662,
+            -0.026680800400771105
+          ]
+        },
+        "timeout": {
+          "difference": 0.023437499999999997,
+          "ci95": [
+            0.009765625,
+            0.037760416666666664
+          ]
+        },
+        "steps": {
+          "difference": 0.39192708333333337,
+          "ci95": [
+            0.19791666666666666,
+            0.5950683593749997
+          ]
+        }
+      }
+    },
+    {
+      "candidate": "v33s1_150",
+      "reference": "gigpo_150",
+      "metrics": {
+        "success": {
+          "difference": -0.014973958333333336,
+          "ci95": [
+            -0.04427083333333334,
+            0.014322916666666657
+          ]
+        },
+        "score": {
+          "difference": -0.016076010758627947,
+          "ci95": [
+            -0.0398066854252157,
+            0.007470600313495818
+          ]
+        },
+        "timeout": {
+          "difference": -0.005208333333333336,
+          "ci95": [
+            -0.02213541666666667,
+            0.011067708333333332
+          ]
+        },
+        "steps": {
+          "difference": 0.263671875,
+          "ci95": [
+            0.098291015625,
+            0.435546875
+          ]
+        }
+      }
+    },
+    {
+      "candidate": "v33s1_150",
+      "reference": "aligned_150",
+      "metrics": {
+        "success": {
+          "difference": 0.041015625,
+          "ci95": [
+            0.005208333333333332,
+            0.076171875
+          ]
+        },
+        "score": {
+          "difference": 0.031580283865440116,
+          "ci95": [
+            0.005161367088857321,
+            0.058712739666475
+          ]
+        },
+        "timeout": {
+          "difference": 0.0032552083333333313,
+          "ci95": [
+            -0.013020833333333336,
+            0.01953125
+          ]
+        },
+        "steps": {
+          "difference": 0.32486979166666674,
+          "ci95": [
+            0.14257812500000003,
+            0.5182291666666667
+          ]
+        }
+      }
+    },
+    {
+      "candidate": "v33s1_150",
+      "reference": "polarity_150",
+      "metrics": {
+        "success": {
+          "difference": -0.04231770833333333,
+          "ci95": [
+            -0.068359375,
+            -0.016927083333333336
+          ]
+        },
+        "score": {
+          "difference": -0.031716208776755656,
+          "ci95": [
+            -0.05286670191968043,
+            -0.00999005082916218
+          ]
+        },
+        "timeout": {
+          "difference": 0.013020833333333334,
+          "ci95": [
+            -0.001302083333333333,
+            0.02734375
+          ]
+        },
+        "steps": {
+          "difference": -0.03645833333333333,
+          "ci95": [
+            -0.21160481770833334,
+            0.14845377604166643
+          ]
+        }
+      }
+    },
+    {
+      "candidate": "v33s2_150",
+      "reference": "v33_150",
+      "metrics": {
+        "success": {
+          "difference": -0.032552083333333336,
+          "ci95": [
+            -0.05598958333333334,
+            -0.00846354166666667
+          ]
+        },
+        "score": {
+          "difference": -0.0009809427045755152,
+          "ci95": [
+            -0.016622664986922796,
+            0.014427924908027448
+          ]
+        },
+        "timeout": {
+          "difference": 0.003255208333333333,
+          "ci95": [
+            -0.005859375,
+            0.01171875
+          ]
+        },
+        "steps": {
+          "difference": 0.7063802083333333,
+          "ci95": [
+            0.5475260416666666,
+            0.8704427083333334
+          ]
+        }
+      }
+    },
+    {
+      "candidate": "v33s2_150",
+      "reference": "gigpo_150",
+      "metrics": {
+        "success": {
+          "difference": 0.007812499999999996,
+          "ci95": [
+            -0.015625000000000003,
+            0.03190104166666666
+          ]
+        },
+        "score": {
+          "difference": 0.030669668692129632,
+          "ci95": [
+            0.01031903225897367,
+            0.0517908064790389
+          ]
+        },
+        "timeout": {
+          "difference": -0.025390625000000003,
+          "ci95": [
+            -0.04296875,
+            -0.009765625
+          ]
+        },
+        "steps": {
+          "difference": 0.578125,
+          "ci95": [
+            0.392578125,
+            0.76171875
+          ]
+        }
+      }
+    },
+    {
+      "candidate": "v33s2_150",
+      "reference": "aligned_150",
+      "metrics": {
+        "success": {
+          "difference": 0.06380208333333333,
+          "ci95": [
+            0.031901041666666664,
+            0.095703125
+          ]
+        },
+        "score": {
+          "difference": 0.07832596331619769,
+          "ci95": [
+            0.0548178358055067,
+            0.10282130902589887
+          ]
+        },
+        "timeout": {
+          "difference": -0.016927083333333336,
+          "ci95": [
+            -0.032552083333333336,
+            -0.0026041666666666674
+          ]
+        },
+        "steps": {
+          "difference": 0.6393229166666667,
+          "ci95": [
+            0.45572916666666663,
+            0.8183756510416664
+          ]
+        }
+      }
+    },
+    {
+      "candidate": "v33s2_150",
+      "reference": "polarity_150",
+      "metrics": {
+        "success": {
+          "difference": -0.019531250000000007,
+          "ci95": [
+            -0.04361979166666667,
+            0.004557291666666665
+          ]
+        },
+        "score": {
+          "difference": 0.015029470674001923,
+          "ci95": [
+            -0.0028262307670266617,
+            0.033327792785556455
+          ]
+        },
+        "timeout": {
+          "difference": -0.007161458333333334,
+          "ci95": [
+            -0.019531249999999997,
+            0.0039062499999999996
+          ]
+        },
+        "steps": {
+          "difference": 0.2779947916666667,
+          "ci95": [
+            0.10091145833333337,
+            0.45638020833333326
+          ]
+        }
+      }
+    }
+  ],
+  "seed_pool": {
+    "seeds": [
+      "v33_150",
+      "v33s1_150",
+      "v33s2_150"
+    ],
+    "per_seed": {
+      "v33_150": {
+        "success": 0.7467447916666666,
+        "score": 0.8715055808268699,
+        "timeout": 0.008463541666666666
+      },
+      "v33s1_150": {
+        "success": 0.69140625,
+        "score": 0.8237789586715368,
+        "timeout": 0.031901041666666664
+      },
+      "v33s2_150": {
+        "success": 0.7141927083333334,
+        "score": 0.8705246381222944,
+        "timeout": 0.01171875
+      }
+    },
+    "mean": {
+      "success": 0.7174479166666666,
+      "score": 0.8552697258735671,
+      "timeout": 0.017361111111111112
+    },
+    "sd_across_seeds": {
+      "success": 0.02781251219178882,
+      "score": 0.02727621448032629,
+      "timeout": 0.012696703538463605
+    },
+    "minus_gigpo_150": {
+      "success": {
+        "difference": 0.011067708333333318,
+        "ci95": [
+          -0.01019965277777779,
+          0.0329861111111111
+        ]
+      },
+      "score": {
+        "difference": 0.015414756443402278,
+        "ci95": [
+          -0.003513438812104176,
+          0.03501157389792643
+        ]
+      },
+      "timeout": {
+        "difference": -0.019748263888888888,
+        "ci95": [
+          -0.035807291666666664,
+          -0.005425347222222221
+        ]
+      }
+    }
+  },
+  "interpretation": "Paired bootstrap of 512 task clusters after averaging 3 generation repeats. Each v3.3 seed is compared with GiGPO seed 0, the only local GiGPO run. seed_pool averages v3.3 seeds 0-2 at their fixed final iteration 150; its CI covers tasks and generation only, and sd_across_seeds has n=3. Reused development panel; no unseen-goal claim."
+}
