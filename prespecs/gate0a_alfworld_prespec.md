@@ -50,3 +50,17 @@
   - **Negative / Reversal:** Paired mean `≤ −1.5 pp` → explicitly report failure to replicate H800 `s0` gain under same-stack confirmation.
 - **Ablations (`s1, s2`, same hardware as their paired `r2`/`GiGPO`):** `C3=0` and landmark-rank permutation (logging % actions with changed credit & sign flip rate; rank-permutation results interpreted only if perturbation exceeds prespecified minimum action-change threshold).
 - **Failure / Rerun Policy:** If Iteration 1 CRN task-ID verification fails between `r2` and `GiGPO`, abort both arms immediately, fix RNG/seed coupling, record incident, and restart cleanly from step 0. Hardware crash/OOM resumes cleanly via `resume_mode: auto` from the latest verified `V83_COMPLETE.json` checkpoint.
+
+## 4. Pre-Launch Hardware Consolidation Addendum (Frozen Prior to Snellius `sbatch`, 2026-11-27T18:10:01Z)
+
+- **Update:** Prior to launching any confirmation seed, all ALFWorld confirmation seeds (`s1, s2, s3`) and ablations are consolidated onto **Snellius `gpu_h100`** (eliminating cross-hardware block variation within ALFWorld completely). All ALFWorld evaluations will likewise execute on Snellius `gpu_h100` under the same frozen `.venv`.
+- **Snellius Frozen `.venv` (`~/projects/hanning/gradus/.venv`) `pip freeze` SHA256:** `9639c1f7967109788ca88467d2e325dc637a9b637de02e42f680cebe59d1d9fe`
+- **Snellius Model Contract (`Qwen2.5-1.5B-Instruct`):** `9fefc50983db24a88c330d545b7393696577e3c2c21b8f828e9bbb5435794524`
+- **Snellius Zero-Diff & Whitelist Diff:** `SNELLIUS_ZERO_DIFF_AND_WHITELIST: PASS`
+- **Frozen Snellius `s1` Arm Configs (2×H100 94GB per arm, `--gpus-per-node=2 --cpus-per-task=32 --mem=320G`):**
+  - **GRADUS `r2` (`beta=0.5`):** `alfworld-gradus-r2-h100-s1-20261128`
+    - `config_sha256`: `550f96a15feb6c817cc5b7fef5ed2f36149e1a2b54020efc726e5f26f0f63cf1`
+    - `repro_config_hash`: `d3c8346b07b54233a49746c4d9d704449deb7138852d74f4d4afa61c75c02e06`
+  - **Paired `GiGPO` (`beta=0.0`):** `alfworld-gigpo-h100-s1-20261128`
+    - `config_sha256`: `13e3a4046064288160c0b4d362b7ff06d118b84da4f3f8a59da46c6a0e4f2835`
+    - `repro_config_hash`: `4a2a3ddb890d84be19dc01ee2ef10852f90d5d7b6e68660521edb2897a79a1d1`
